@@ -1,10 +1,10 @@
 # White-vs.-Black-Games-and-Strategies-2-
 Quinton, Maggie, Zoe, Piyush
 
-Quinton -
+Quinton - Classical model, presentation
 
-Maggie -
+Maggie - Bullet model, presentation
 
-Zoe - 
+Zoe - Blitz model, presentation
 
 Piyush - Report, presentation
